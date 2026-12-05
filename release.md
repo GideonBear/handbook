@@ -1,4 +1,4 @@
-## Ubuntu glibc
+## glibc
 
 ```md
 This release upgrades the Ubuntu version used to build the binaries from 22.04 to 24.04, as GitHub is retiring the ubuntu-22.04 runners.
@@ -18,3 +18,15 @@ What you can do if you are on one of these distributions:
 
 - [ ] Change the .deb dependency on `libc6`
 - [ ] Change the deb-get supported versions
+
+## MSRV
+
+```md
+Topgrade v17.0.0 bumps the MSRV (minimum supported Rust version) from 1.84.1 to 1.88.0. This is not a breaking changes for users.
+
+If the bumped MSRV hinders you in using or packaging Topgrade, please let us know by opening an issue!
+```
+
+- [ ] [OpenBSD](https://www.openbsdhandbook.com/package-search/?q=rust&branch=release)
+- [ ] RHEL
+- [ ] Repology alle checken
