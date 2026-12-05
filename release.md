@@ -16,7 +16,7 @@ What you can do if you are on one of these distributions:
 * Build Topgrade from source
 ```
 
-- [ ] Change the cargo-deb dependency on `libc6`
+- [ ] Make sure the cargo-deb dependency on `libc6` is correct
 - [ ] Change the deb-get supported versions
 
 ## MSRV
