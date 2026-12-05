@@ -29,4 +29,4 @@ If the bumped MSRV hinders you in using or packaging Topgrade, please let us kno
 
 - [ ] [OpenBSD](https://www.openbsdhandbook.com/package-search/?q=rust&branch=release)
 - [ ] RHEL
-- [ ] Repology alle checken
+- [ ] Repology check all
