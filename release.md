@@ -27,7 +27,7 @@ What you can do if you are on one of these distributions:
 ## MSRV
 
 ```md
-Topgrade v17.0.0 bumps the MSRV (minimum supported Rust version) from 1.84.1 to 1.88.0. This is not a breaking changes for users.
+Topgrade v17.0.0 bumps the MSRV (minimum supported Rust version) from 1.84.1 to 1.88.0. This is not a breaking change for users.
 
 If the bumped MSRV hinders you in using or packaging Topgrade, please let us know by opening an issue!
 ```
