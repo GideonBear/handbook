@@ -12,7 +12,7 @@ This means the `x86_64-unknown-linux-gnu` and `amd64.deb` release assets now req
 
 These distros can no longer run the GNU builds:
 * Ubuntu 22.04 and derivatives such as Linux Mint 21.x
-* Debian 12 (bookworm), including Raspberry Pi OS bookworm
+* Debian 12 (bookworm)
 * RHEL / AlmaLinux / Rocky Linux 9
 
 What you can do if you are on one of these distributions:
